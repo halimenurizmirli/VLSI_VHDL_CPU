@@ -23,9 +23,10 @@ cpu_project/
 │   └── cpu_tb.vhd                # Öğrenci 2 — testbench
 │
 ├── docs/                         # Rapor ve diyagramlar
-│   ├── block_diagram.png         # CPU blok diyagramı
-│   ├── fsm_diagram.png           # Control Unit FSM diyagramı
-│   ├── waveforms/                # Vivado ekran görüntüleri
+│   ├── Adim_0_Ortak_Teknik_Kararlar.md
+│   ├── Guncellenmiş_Is_Bolumu_ve_Proje_Plani.md
+│   ├── VLSI_Final_Project.pdf
+│   ├── vhdl_cheat_sheet.pdf
 │   └── report.pdf                # Final raporu
 │
 ├── scripts/                      # Yardımcı araçlar
